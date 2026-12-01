@@ -1,196 +1,315 @@
-/* --- Pengaturan Dasar & Tema Gelap Modern --- */
-:root {
-    --bg-color: #0b0f19;        /* Background gelap */
-    --card-bg: #1e293b;         /* Warna kotak */
-    --text-color: #f8fafc;      /* Warna teks putih bersih */
-    --text-muted: #cbd5e1;      /* Warna teks abu-abu terang */
-    --accent-color: #38bdf8;    /* Warna biru cerah */
-    --accent-gradient: linear-gradient(135deg, #3b82f6, #6366f1);
-}
+
+/* ================================
+   DARK ELEGANT PORTFOLIO
+================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
 }
 
 body {
-    background-color: var(--bg-color);
-    color: var(--text-color);
-    line-height: 1.6;
-    padding-bottom: 3rem;
+    font-family: 'Poppins', sans-serif;
+    background: #0b0f19;
+    color: #e5e7eb;
+    line-height: 1.7;
+    padding-bottom: 50px;
 }
 
-/* --- Header / Navigasi Atas --- */
+/* ================================
+   HEADER
+================================ */
+
 header {
-    background: var(--accent-gradient);
-    color: white;
-    padding: 2.5rem 2rem;
+    background: rgba(17, 24, 39, 0.9);
+    padding: 35px 8%;
     text-align: center;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    border-bottom: 1px solid rgba(139, 92, 246, 0.2);
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
 }
 
 header h1 {
-    font-size: 2.4rem;
-    font-weight: 700;
-    margin-bottom: 0.3rem;
+    font-size: 35px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, #a78bfa, #60a5fa);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
 }
 
 header p {
-    font-size: 1.05rem;
-    color: #e2e8f0;
-    margin-bottom: 1.5rem;
+    color: #9ca3af;
+    margin: 8px 0 25px;
+    font-size: 14px;
 }
 
+/* NAVIGATION */
+
 header ul {
-    list-style: none;
     display: flex;
     justify-content: center;
-    gap: 1rem;
+    gap: 15px;
+    list-style: none;
+    flex-wrap: wrap;
 }
 
 header ul li a {
-    color: #ffffff;
     text-decoration: none;
-    font-weight: 600;
-    padding: 0.5rem 1.2rem;
-    border-radius: 8px;
-    background: rgba(255, 255, 255, 0.15);
-    transition: all 0.3s ease;
+    color: #d1d5db;
+    padding: 9px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+    transition: 0.3s ease;
 }
 
 header ul li a:hover {
-    background: #ffffff;
-    color: #1e3a8a;
+    background: #8b5cf6;
+    color: white;
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.4);
 }
 
-/* --- Konten Utama --- */
-main {
-    max-width: 900px;
-    margin: 2.5rem auto;
-    padding: 0 1.5rem;
-    display: grid;
-    gap: 2rem;
-}
+/* ================================
+   PROFILE CARD
+================================ */
 
-/* --- Profile Card (Foto di Kiri, Teks di Kanan) --- */
 .profile-card {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 35px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 2.5rem;
-    background: var(--card-bg);
-    padding: 2.5rem;
-    border-radius: 16px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    gap: 40px;
+    background: linear-gradient(
+        145deg,
+        #171e2e,
+        #111827
+    );
+    border: 1px solid #293449;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    transition: 0.4s ease;
 }
 
-/* Kotak Pembungkus Foto di Kiri */
+.profile-card:hover {
+    transform: translateY(-5px);
+    border-color: #8b5cf6;
+    box-shadow: 0 15px 45px rgba(139, 92, 246, 0.12);
+}
+
+/* PROFILE IMAGE */
+
 .profile-img-container {
     flex-shrink: 0;
 }
 
-/* Ukuran Foto Sedang/Pas */
 .profile-img {
-    width: 180px;
-    height: 180px;
-    border-radius: 50%;
+    width: 220px;
+    height: 250px;
     object-fit: cover;
-    border: 4px solid var(--accent-color);
-    box-shadow: 0 0 25px rgba(56, 189, 248, 0.4);
-    display: block;
-    transition: transform 0.3s ease;
+    border-radius: 20px;
+    border: 3px solid #8b5cf6;
+    box-shadow: 0 0 25px rgba(139, 92, 246, 0.2);
 }
 
-.profile-img:hover {
-    transform: scale(1.05);
-}
-
-/* Kotak Teks Biodata di Kanan */
-.profile-info {
-    flex: 1;
-    text-align: left;
-}
+/* PROFILE INFO */
 
 .profile-info h2 {
-    color: var(--accent-color);
-    font-size: 1.8rem;
-    margin-bottom: 0.8rem;
+    font-size: 27px;
+    color: #c4b5fd;
+    margin-bottom: 15px;
 }
 
 .profile-info p {
-    color: var(--text-muted);
-    margin-bottom: 0.5rem;
-    font-size: 1rem;
+    color: #9ca3af;
+    margin-bottom: 10px;
+    font-size: 14px;
 }
 
 .profile-info strong {
-    color: var(--text-color);
+    color: #e5e7eb;
 }
 
+/* BUTTON */
+
 .profile-btn-container {
-    margin-top: 1.2rem;
+    margin-top: 22px;
 }
 
 .btn-proyek {
     display: inline-block;
-    background: var(--accent-gradient);
+    padding: 12px 25px;
+    background: linear-gradient(90deg, #7c3aed, #3b82f6);
     color: white;
-    padding: 0.6rem 1.2rem;
-    border-radius: 8px;
     text-decoration: none;
+    border-radius: 10px;
+    font-size: 14px;
     font-weight: 600;
-    transition: all 0.3s ease;
+    transition: 0.3s ease;
 }
 
 .btn-proyek:hover {
-    transform: translateY(-2px);
-    opacity: 0.9;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(124, 58, 237, 0.4);
 }
 
-/* --- Kotak Section Lainnya --- */
+/* ================================
+   SECTION CONTENT
+================================ */
+
 section {
-    background: var(--card-bg);
-    padding: 2rem;
-    border-radius: 16px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 30px 35px;
+    background: #151c2b;
+    border: 1px solid #263247;
+    border-radius: 18px;
+    transition: 0.3s ease;
+}
+
+section:hover {
+    border-color: #7c3aed;
+    transform: translateY(-3px);
 }
 
 section h2 {
-    color: var(--accent-color);
-    font-size: 1.4rem;
-    margin-bottom: 1rem;
-    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
-    padding-bottom: 0.5rem;
+    color: #a78bfa;
+    font-size: 22px;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #293449;
 }
 
-p, li {
-    color: var(--text-muted);
+section p {
+    color: #b0b8c8;
+    font-size: 14px;
 }
 
-ul, ol {
-    margin-left: 1.5rem;
-    margin-top: 0.5rem;
+section ul,
+section ol {
+    padding-left: 25px;
+    color: #b0b8c8;
 }
 
-li {
-    margin-bottom: 0.5rem;
-    color: var(--text-color);
+section li {
+    margin: 8px 0;
+    font-size: 14px;
 }
+
+section li::marker {
+    color: #8b5cf6;
+}
+
+/* LINKS */
 
 section a {
-    color: #38bdf8;
+    color: #60a5fa;
     text-decoration: none;
+    transition: 0.3s;
 }
 
-/* --- Konten Utama (Dibuat agak kecil dan pas di tengah) --- */
-main {
-    max-width: 720px;       /* Ukuran lebar maksimal kotak (bisa diubah sesuai selera, misal 700px) */
-    margin: 2.5rem auto;    /* 'auto' membuat posisi kotaknya otomatis ada di tengah-tengah */
-    padding: 0 1rem;
-    display: grid;
-    gap: 2rem;
+section a:hover {
+    color: #c4b5fd;
+    text-decoration: underline;
+}
+
+/* ================================
+   STUDY SCHEDULE
+================================ */
+
+.card-jadwal {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 35px;
+    background: #151c2b;
+    border: 1px solid #293449;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.card-jadwal h2 {
+    color: #c4b5fd;
+    font-size: 28px;
+    text-align: center;
+}
+
+.subtitle {
+    color: #9ca3af;
+    text-align: center;
+    margin: 8px 0 30px;
+    font-size: 14px;
+}
+
+/* TABLE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+}
+
+thead {
+    background: linear-gradient(90deg, #6d28d9, #2563eb);
+    color: white;
+}
+
+th, td {
+    padding: 16px;
+    text-align: left;
+    font-size: 14px;
+}
+
+tbody tr {
+    border-bottom: 1px solid #293449;
+    transition: 0.3s;
+}
+
+tbody tr:hover {
+    background: #202a3d;
+}
+
+tbody td {
+    color: #cbd5e1;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    .profile-card {
+        margin: 30px 18px;
+        padding: 25px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-img {
+        width: 180px;
+        height: 200px;
+    }
+
+    section {
+        margin: 20px 18px;
+        padding: 25px;
+    }
+
+    .card-jadwal {
+        margin: 30px 15px;
+        padding: 20px;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 550px;
+    }
 }
