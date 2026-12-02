@@ -1,31 +1,79 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sa'adatul Fitriah | Kontak</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
     <header>
         <h1>Sa'adatul Fitriah</h1>
-        <p>Siswa kelas X SMK,calon junior Web Developer</p>
+        <p>Siswa kelas x SMK, calon junior web developer di kelas industri UBIG</p>
 
-    <ul>
-        <li><a href="index.html">Beranda</a></li>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
             <li><a href="Proyek.html">Proyek</a></li>
             <li><a href="Kontak.html">Kontak</a></li>
-    </ul>
+        </ul>
     </header>
 
-
     <main>
-        <section>
-    <h2>Hubungi Saya</h2>
-    <p>Punya Pertanyaan atau ingin bekerja sama ? Isi Form berikut.</p>
-</section>
-        
+
+        <section class="content-section" id="kontak">
+
+            <h2>Hubungi Saya</h2>
+
+            <p>
+                Punya pertanyaan atau ingin bekerja sama?
+                Isi formulir berikut.
+            </p>
+
+            <form class="contact-form" onsubmit="kirimPesan(event)">
+
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama"
+                    placeholder="Masukkan nama kamu" required>
+
+                <label for="email">Alamat Email</label>
+                <input type="email" id="email"
+                    placeholder="Masukkan email kamu" required>
+
+                <label for="topik">Topik Pesan</label>
+                <select id="topik" required>
+                    <option value="" disabled selected>Pilih topik</option>
+                    <option value="Bertanya">Bertanya</option>
+                    <option value="Kerja Sama">Kerja Sama</option>
+                    <option value="Saran">Saran</option>
+                    <option value="Lainnya">Lainnya</option>
+                </select>
+
+                <label for="pesan">Pesan</label>
+                <textarea id="pesan"
+                    placeholder="Tuliskan pesan kamu di sini..."
+                    required></textarea>
+
+                <button type="submit">Kirim Pesan</button>
+
+            </form>
+
+        </section>
+
     </main>
+
+    <script>
+        function kirimPesan(event) {
+            event.preventDefault();
+
+            alert("Terima kasih! Pesan kamu berhasil diisi.");
+
+            event.target.reset();
+        }
+    </script>
 
 </body>
 </html>
